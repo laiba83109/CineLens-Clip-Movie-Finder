@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CineLens Movie Finder — Find any movie from a clip, image, or name</title>
+    <meta
+      name="description"
+      content="CineLens Movie Finder helps you identify movies and TV shows from a screenshot, video clip, URL, or title. Browse trending movies and get trailers, ratings, and details."
+    />
+    <meta name="theme-color" content="#111015" />
+    <link rel="icon" href="/assets/logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css?v=15" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#/" data-nav>
+        <img src="/assets/logo.jpg" alt="CineLens logo" />
+        <span>
+          <strong>CineLens</strong>
+          <small>Movie Finder</small>
+        </span>
+      </a>
+      <form class="header-search" id="header-search">
+        <input
+          id="header-query"
+          type="search"
+          placeholder="Search movies"
+          autocomplete="off"
+        />
+        <button type="submit" aria-label="Search">Search</button>
+      </form>
+      <nav class="header-nav" id="header-nav">
+        <a href="#/" data-nav>Home</a>
+        <a href="#/find-image" data-nav>Image</a>
+        <a href="#/find-video" data-nav>Video clip</a>
+        <a href="#/find-url" data-nav>URL</a>
+        <a href="#/trending" data-nav>Trending</a>
+        <a href="#/top-rated" data-nav>Top rated</a>
+        <a href="#/about" data-nav>About</a>
+        <a
+          class="btn btn-ghost"
+          href="https://play.google.com/store/apps/details?id=com.appexsoft.cinelens.moviefinder&hl=en"
+          target="_blank"
+          rel="noopener"
+          >Get the app</a
+        >
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+    </header>
+
+    <main id="app" class="app-shell"></main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>CineLens Clip Movie Finder</strong>
+        <p>Find movies from screenshots, clips, links, and titles.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#/find-image" data-nav>Find by image</a>
+        <a href="#/find-video" data-nav>Find by video</a>
+        <a href="#/find-url" data-nav>Find by URL</a>
+        <a href="#/trending" data-nav>Trending</a>
+        <a href="#/about" data-nav>About</a>
+        <a href="#/contact" data-nav>Contact</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="mailto:appexsoft@gmail.com">Feedback</a>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.appexsoft.cinelens.moviefinder&hl=en"
+          target="_blank"
+          rel="noopener"
+          >Google Play</a
+        >
+      </div>
+      <p class="tmdb-note">
+        This product uses the TMDB API but is not endorsed or certified by TMDB.
+      </p>
+    </footer>
+
+    <div class="toast" id="toast" hidden></div>
+    <div class="loading-overlay" id="loading-overlay" hidden>
+      <div class="loader-card">
+        <div class="spinner"></div>
+        <h2 id="loading-title">Finding movie</h2>
+        <p id="loading-copy">This can take up to 30 seconds.</p>
+      </div>
+    </div>
+    <script src="/js/app.js?v=14"></script>
+  </body>
+</html>

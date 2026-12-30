@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "906475312228",
+    "project_id": "cinelens-clip-movie-finder",
+    "storage_bucket": "cinelens-clip-movie-finder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906475312228:android:774c08218e334b45213b71",
+        "android_client_info": {
+          "package_name": "com.appexsoft.cinelens.moviefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvFqvqhWpFpdmGJK0dFAZwdQUU_qnChvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      },
+      "admob_app_id": "ca-app-pub-6044006890313003~5394697795"
+    }
+  ],
+  "configuration_version": "1"
+}
